@@ -1,0 +1,10 @@
+/Users/semihkartal/Desktop/denemler/hata yönetimi/bin/Debug/net10.0/hata yönetimi
+/Users/semihkartal/Desktop/denemler/hata yönetimi/bin/Debug/net10.0/hata yönetimi.dll
+/Users/semihkartal/Desktop/denemler/hata yönetimi/bin/Debug/net10.0/hata yönetimi.pdb
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/hata yönetimi.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/hata yönetimi.AssemblyInfoInputs.cache
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/hata yönetimi.AssemblyInfo.cs
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/hata yönetimi.csproj.CoreCompileInputs.cache
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/hata yönetimi.dll
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/refint/hata yönetimi.dll
+/Users/semihkartal/Desktop/denemler/hata yönetimi/obj/Debug/net10.0/hata yönetimi.pdb
